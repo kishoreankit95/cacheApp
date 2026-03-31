@@ -1,0 +1,13 @@
+spring:
+  data:
+    redis:
+      host: redis-18015.crce276.ap-south-1-3.ec2.cloud.redislabs.com
+      port: 18015
+      username: default
+      password: cQEL8rP9unCIOwxIOUtmq8TcbRCWJ2Sh
+      ssl:
+        enabled: false
+logging:
+  level:
+    org.springframework.data.redis: DEBUG
+    org.springframework.cache: DEBUG
